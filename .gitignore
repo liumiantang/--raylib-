@@ -1,0 +1,28 @@
+# Build outputs
+build/
+*.exe
+*.dll
+*.obj
+*.o
+*.a
+*.lib
+*.so
+*.dylib
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+
+# IDE files
+.vs/
+*.suo
+*.user
+*.sln
+*.vcxproj*
+
+# OS generated files
+.DS_Store
+Thumbs.db
